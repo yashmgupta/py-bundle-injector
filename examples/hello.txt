@@ -1,0 +1,2 @@
+Hello, World!
+This file was embedded inside a Python script.
